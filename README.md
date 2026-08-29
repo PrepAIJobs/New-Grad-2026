@@ -12,6 +12,8 @@ Welcome! This open-source repository is curated and maintained by **PrepAI** to 
 🤝 Inspired by the incredible work of **Pitt CSC**, **Vansh & Ouckah**, and **Simplify**  
 📬 📬 Got a job to add? [**Submit an issue**](https://github.com/prepai-dev/New-Grad-2026/issues) and check out our [**contribution guidelines**](./CONTRIBUTING.md)!
 
+You can also [search and filter the jobs from this repository on openings.dev](https://openings.dev/communities/PrepAIJobs/New-Grad-2026). Each result links back to the original issue for current details and application instructions.
+
 ---
 
 ## 🚀 Tired of Job Portals? Let <strong>PrepAI</strong> Apply *for* You
